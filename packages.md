@@ -35,6 +35,9 @@ zabbix.tar.gz 组成部分
 # 更新方法
 
 > (1)将zabbix3.0.x 源码包下载，并将 zabbix-3.0.x/frontends/php 拷贝出来后重命名为zabbix-3.0.x
+
 > (2)【非必须】根据[graphtrees](https://github.com/BillWang139967/graphtrees)将 graphtrees 添加到目录中
+
 > (3)【非必须】将旧项目中的fonts/DejaVuSans.ttf拷贝到新的zabbix-3.0.x
+
 > (4)将新的zabbix-3.0.x目录打包为zabbix.tar.gz
