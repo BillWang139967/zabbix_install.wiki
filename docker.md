@@ -24,3 +24,9 @@ Starting Monit 5.14 daemon with http interface at [*]:2812
 ```
 # docker exec -i -t zabbix /bin/bash
 ```
+# 牛刀小试
+**使用zabbix_server docker容器监控物理机(本机)**
+```
+(1)物理机器安装 zabbix_agent 时,配置 zabbix_server 的 IP 为 zabbix_server 的容器IP(docker inspect zabbix | grep IPAddress)
+(2)zabbix server 配置物理机器的IP为(172.17.0.1)
+```
