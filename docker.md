@@ -6,6 +6,10 @@
 > * MySQL instance supporting Zabbix, 用户为 `zabbix` 密码为`zabbix`
 > * Monit deamon managing the processes (http://$container_ip:2812, user 'myuser' and password 'mypassword').
 
+# 安装docker
+
+安装docker部分可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/)中docker部分
+
 # 运行容器
 ```
 #mkdir -p /mnt/mysql/
