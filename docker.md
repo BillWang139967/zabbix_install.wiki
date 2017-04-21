@@ -8,7 +8,7 @@
 
 # 安装docker
 
-安装docker部分可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/)中docker部分
+安装docker可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/)中docker部分
 
 # 运行容器
 ```
