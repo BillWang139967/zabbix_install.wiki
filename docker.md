@@ -1,8 +1,8 @@
 # 简介
-本容器提供以下服务
+zabbix server 容器(meetbill/zabbix)提供以下服务
+
 > * zabbix 服务端(端口为10051)
 > * Zabbix Web 端口为80 (e.g. http://$container_ip )
-> * Zabbix Agent
 > * MySQL instance supporting Zabbix, 用户为 `zabbix` 密码为`zabbix`
 > * Monit deamon managing the processes (http://$container_ip:2812, user 'myuser' and password 'mypassword').
 
