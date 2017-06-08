@@ -17,13 +17,13 @@
 -p 10051:10051 \
 -p 80:80 \
 -p 2812:2812 \
--v /mnt/mysql/:/var/lib/mysql \
+-v /var/lib/zabbix/:/var/lib/mysql \
 -v /etc/zabbix/alert:/etc/zabbix/alert \
 --name zabbix meetbill/zabbix
 ```
 执行上述命令后，会拉取`meetbill/zabbix`镜像，并指定启动后的容器名字为`zabbix`，启动容器后，会花费一点儿时间初始化数据库，可以通过下面命令查看初始化数据库进度
 
-同时运行容器时加 `-v /mnt/mysql:/var/lib/mysql` 将mysql数据存储在本地目录 /mnt/mysql 中
+同时运行容器时加 `-v /var/lib/zabbix:/var/lib/mysql` 将mysql数据存储在本地目录 /mnt/mysql 中
 `-v /etc/zabbix/alert:/etc/zabbix/alert` 可以在此目录配置邮件监控发送邮箱配置
 ```
 #docker logs -f zabbix
