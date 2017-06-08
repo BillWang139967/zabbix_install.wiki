@@ -12,7 +12,6 @@ zabbix server 容器(meetbill/zabbix)提供以下服务
 
 # 运行容器
 ```
-#mkdir -p /mnt/mysql/
 #docker run -d  \
 -p 10051:10051 \
 -p 80:80 \
