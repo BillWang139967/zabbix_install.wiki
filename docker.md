@@ -29,8 +29,21 @@ zabbix server 容器(meetbill/zabbix)提供以下服务
 ```
 #docker logs -f zabbix
 --------------------------------------------------------------出现以下内容初始化OK
-Generated unique Monit id 9aef6cea978e42756e4e711fbd5a6d58 and stored to '/root/.monit.id'
-Starting Monit 5.14 daemon with http interface at [*]:2812
+Running Monit... 
+'mysqld' process is not running
+ New Monit id: 82f51c8f1808824fa723284546da261e
+ Stored in '/root/.monit.id'
+Starting Monit 5.22.0 daemon with http interface at [*]:2812
+'98a2937cc0ee' Monit 5.22.0 started
+'mysqld' trying to restart
+'mysqld' start: '/sbin/service mysqld start'
+'mysqld' process is running with pid 567
+'zabbix-server' start: '/sbin/service zabbix-server start'
+'nginx' start: '/sbin/service nginx start'
+'php-fpm' trying to restart
+'php-fpm' start: '/sbin/service php-fpm start'
+'php-fpm' process is not running
+'php-fpm' process is running with pid 670
 ```
 
 # 连接容器
