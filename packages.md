@@ -47,7 +47,8 @@
 ```
 # 需要更新列表
 > * zabbix 相关rpm包 [下载地址](http://repo.zabbix.com/zabbix/3.0/rhel/6/x86_64/)
-> * create.sql.tar.gz,docker使用(/usr/share/doc/zabbix-server-mysql-3.0.6)需要使用gunzip解压，使用centos6.5 docker时，没有此目录，同时无法使用unzip命令，需要打为create.sql.tar.gz 包
+> * create.sql.tar.gz
+docker使用,此文件在物理机安装后的(/usr/share/doc/zabbix-server-mysql-3.0.6)目录，需要使用gunzip解压，使用centos6.5 docker时，没有此目录，同时无法使用unzip命令，需要打为create.sql.tar.gz 包
 > * zabbix.tar.gz
 ## zabbix.tar.gz 更新方法
 zabbix.tar.gz 组成部分
