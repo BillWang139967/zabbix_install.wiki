@@ -4,20 +4,46 @@
 
 如何更新此项目为zabbix3.0.6 以上版本
 ```
-zabbix3.0.x/
+[root@meetbill zabbix3.0.6]# tree 
+.
 ├── agent
-│   └── zabbix_agent.sh
+│   └── zabbix_agent.sh
 └── server
     ├── conf
-    │   └── zabbix.conf.php
-    ├── packages(需更新)
-    │   ├── zabbix-agent-3.0.x-1.el6.x86_64.rpm
-    │   ├── zabbix-get-3.0.x-1.el6.x86_64.rpm
-    │   ├── zabbix-server-mysql-3.0.x-1.el6.x86_64.rpm
-    │   ├── zabbix-web-3.0.x-1.el6.noarch.rpm
-    │   └── zabbix-web-mysql-3.0.x-1.el6.noarch.rpm
+    │   ├── mysql
+    │   │   └── my.cnf
+    │   ├── nginx
+    │   │   └── nginx.conf
+    │   ├── php
+    │   │   ├── php.ini
+    │   │   └── www.conf
+    │   └── zabbix
+    │       ├── zabbix.conf.php
+    │       └── zabbix_server.conf
+    ├── Dockerfile
+    ├── env
+    │   └── lnmp.repo
+    ├── packages
+    │   ├── monit
+    │   │   └── monit
+    │   ├── zabbix-agent-3.0.6-1.el6.x86_64.rpm[需更新]
+    │   ├── zabbix-get-3.0.6-1.el6.x86_64.rpm[需更新]
+    │   ├── zabbix-server-mysql-3.0.6-1.el6.x86_64.rpm[需更新]
+    │   ├── zabbix-web-3.0.6-1.el6.noarch.rpm[需更新]
+    │   └── zabbix-web-mysql-3.0.6-1.el6.noarch.rpm[需更新]
+    ├── scripts
+    │   ├── alerts
+    │   │   ├── alert.ini_tpl
+    │   │   └── alerts.py
+    │   ├── docker
+    │   │   ├── create.sql.tar.gz[docker使用,需更新]
+    │   │   ├── entrypoint.sh
+    │   │   └── monitrc
+    │   └── install
+    │       ├── entrypoint.sh
+    │       └── monitrc
     ├── zabbix_server.sh
-    └── zabbix.tar.gz(需更新)
+    └── zabbix.tar.gz[需更新]
 ```
 # packages 更新
 
