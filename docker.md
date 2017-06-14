@@ -8,7 +8,7 @@ zabbix server 容器(meetbill/zabbix)提供以下服务
 
 # 安装docker
 
-安装docker可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/)中docker部分
+安装docker可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html)中docker安装部分
 
 # 运行容器
 ```
