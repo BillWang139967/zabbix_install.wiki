@@ -13,6 +13,7 @@ zabbix server 容器(meetbill/zabbix)提供以下服务
 # 运行容器
 ```
 #docker run -d  \
+--restart always \
 -p 10051:10051 \
 -p 80:80 \
 -p 2812:2812 \
