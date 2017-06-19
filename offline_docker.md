@@ -3,6 +3,14 @@
 
 安装docker可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html)中docker安装部分
 
+## 下载并导入zabbix镜像
+
+[百度云下载](http://pan.baidu.com/s/1eRLTLbO) 密码：b0w5
+
+导入镜像
+```
+#docker load -i zabbix3.0.6.tar
+```
 ## 运行容器
 ```
 #docker run -d  \
