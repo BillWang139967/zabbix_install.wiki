@@ -1,9 +1,12 @@
 # 简介
-## (1)离线安装docker
+## (1)系统准备
+> * centos7.3
+
+## (2)离线安装docker
 
 安装docker可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html)中docker安装部分
 
-## (2)下载并导入zabbix镜像
+## (3)下载并导入zabbix镜像
 
 [百度云下载](http://pan.baidu.com/s/1eRLTLbO) 密码：b0w5
 
@@ -11,18 +14,18 @@
 ```
 #docker load -i zabbix3.0.6.tar
 ```
-## (3)运行容器
+## (4)运行容器
 ```
 #docker run -d  \
 --restart always \
 -p 10051:10051 \
--p 80:80 \
+-p 10080:80 \
 -p 2812:2812 \
 -v /var/lib/zabbix/:/var/lib/mysql \
 -v /etc/zabbix/alert:/etc/zabbix/alert \
 --name zabbix meetbill/zabbix
 ```
-执行上述命令后，会拉取`meetbill/zabbix`镜像，并指定启动后的容器名字为`zabbix`，启动容器后，会花费一点儿时间初始化数据库，可以通过下面命令查看初始化数据库进度
+执行上述命令后，会使用`meetbill/zabbix`镜像，并指定启动后的容器名字为`zabbix`，启动容器后，会花费一点儿时间初始化数据库，可以通过下面命令查看初始化数据库进度
 
 同时运行容器时加 
 > * `-v /var/lib/zabbix:/var/lib/mysql` 将mysql数据存储在本地目录 /var/lib/zabbix 中
@@ -47,4 +50,6 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 'php-fpm' process is not running
 'php-fpm' process is running with pid 670
 ```
+### (5)访问zabbix
 
+访问`http://IP:10080`进行访问zabbix
