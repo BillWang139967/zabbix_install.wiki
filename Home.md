@@ -4,8 +4,10 @@ zabbix server 3.0.6
 > * [zabbix docker(有网环境)](https://github.com/BillWang139967/zabbix_install/wiki/docker)
 > * [zabbix docker(离线环境)](https://github.com/BillWang139967/zabbix_install/wiki/offline_docker)
 > * [安装包说明](https://github.com/BillWang139967/zabbix_install/wiki/packages)
+> * [检查服务状态](https://github.com/BillWang139967/zabbix_install/wiki/check_service)
 
 ## 更新内容
 
 > * [*]将邮件报警程序直接集成到安装包中，这样部署后无需重新进行添加报警脚本等操作(20170608)
-> * [*]更新monit程序，修复主机名无法ping通时，无法启动monit程序问题(20170608)
+> * [*]更新 monit 程序，修复主机名无法 ping 通时，无法启动 monit 程序问题(20170608)
+> * [*]更新 Dockerfile，修复原将修改容器中 /var/lib/php 权限放到 entrypoint.sh 导致启动后的 zabbix 登陆时因为权限导致无法保存 /var/lib/php/session 问题(20170815)
