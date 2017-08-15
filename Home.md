@@ -1,6 +1,6 @@
 zabbix server 3.0.6
 
-> * [zabbix 安装](https://github.com/BillWang139967/zabbix_install/wiki/install)
+> * [zabbix 物理机安装](https://github.com/BillWang139967/zabbix_install/wiki/install)
 > * [zabbix docker(有网环境)](https://github.com/BillWang139967/zabbix_install/wiki/docker)
 > * [zabbix docker(离线环境)](https://github.com/BillWang139967/zabbix_install/wiki/offline_docker)
 > * [安装包说明](https://github.com/BillWang139967/zabbix_install/wiki/packages)
