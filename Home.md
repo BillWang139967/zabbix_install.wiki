@@ -1,8 +1,15 @@
-zabbix server 3.0.6
+## zabbix server 3.0.6
 
-> * [物理机下 zabbix 安装](https://github.com/BillWang139967/zabbix_install/wiki/install)
-> * [zabbix docker(有网环境)](https://github.com/BillWang139967/zabbix_install/wiki/docker)
-> * [zabbix docker(离线环境)](https://github.com/BillWang139967/zabbix_install/wiki/offline_docker)
+> * [zabbix server 物理机安装(Centos6.5)](https://github.com/BillWang139967/zabbix_install/wiki/install)
+> * [zabbix server docker(有网环境)](https://github.com/BillWang139967/zabbix_install/wiki/docker)
+> * [zabbix server docker(离线环境)](https://github.com/BillWang139967/zabbix_install/wiki/offline_docker)
+
+## zabbix agent
+
+> * [zabbix agent Centos 6.5]
+> * [zabbix agent suse 12]
+
+## 其他
 > * [安装包说明](https://github.com/BillWang139967/zabbix_install/wiki/packages)
 > * [检查服务状态](https://github.com/BillWang139967/zabbix_install/wiki/check_service)
 
