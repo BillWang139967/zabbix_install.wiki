@@ -11,7 +11,7 @@
 
 ## 其他
 > * [安装包说明](https://github.com/BillWang139967/zabbix_install/wiki/packages)
-> * [检查服务状态](https://github.com/BillWang139967/zabbix_install/wiki/check_service)
+> * [容器中检查服务状态](https://github.com/BillWang139967/zabbix_install/wiki/check_service)
 
 ## 更新内容
 
