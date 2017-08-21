@@ -1,4 +1,4 @@
-# 物理机下 zabbix 安装
+# 物理机下 zabbix server安装
 ## 环境
 * centos6.5
 ## zabbix 服务端
