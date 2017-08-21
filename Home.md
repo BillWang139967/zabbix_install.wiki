@@ -6,8 +6,8 @@
 
 ## zabbix agent
 
-> * [zabbix agent Centos 6.5]
-> * [zabbix agent suse 12]
+> * [zabbix agent Centos 6.5](https://github.com/BillWang139967/zabbix_install/wiki/agent_centos)
+> * [zabbix agent suse 12](https://github.com/BillWang139967/zabbix_install/wiki/agent_suse)
 
 ## 其他
 > * [安装包说明](https://github.com/BillWang139967/zabbix_install/wiki/packages)
