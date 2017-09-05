@@ -93,3 +93,7 @@ Monit daemon with PID 1 awakened
 Running Monit...
 Monit daemon with PID 1 awakened
 ```
+目前解决方法
+```
+重启一个 zabbix docker
+```
