@@ -89,7 +89,7 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 ## 4.1 服务器异常关闭重启后 zaabbix docker 无法启动
 提示如下
 ```
-# zabbix logs zabbix
+# docker logs zabbix
 Monit daemon with PID 1 awakened
 Running Monit...
 Monit daemon with PID 1 awakened
