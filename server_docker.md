@@ -73,8 +73,8 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 ```
 ## 3.2 查看服务运行状态
 访问 `http://ip:2812` (其中的 IP 更换为服务器IP)
-> * 登陆名:'myuser'
-> * 密码:'mypassword'
+> * 登陆名:`myuser`
+> * 密码:`mypassword`
 ## 3.3 牛刀小试
 **使用zabbix_server docker容器监控物理机(本机)**
 ```
