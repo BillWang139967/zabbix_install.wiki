@@ -9,7 +9,7 @@
     * [3.1 连接容器](#31-连接容器)
     * [3.2 牛刀小试](#32-牛刀小试)
 * [4 未解决问题](#4-未解决问题)
-    * [4.1 服务器异常关闭后重启后 zaabbix docker 无法启动](#41-服务器异常关闭后重启后-zaabbix-docker-无法启动)
+    * [4.1 服务器异常关闭重启后 zaabbix docker 无法启动](#41-服务器异常关闭重启后-zaabbix-docker-无法启动)
 
 
 <!-- vim-markdown-toc -->
@@ -86,7 +86,7 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 ```
 # 4 未解决问题
 
-## 4.1 服务器异常关闭后重启后 zaabbix docker 无法启动
+## 4.1 服务器异常关闭重启后 zaabbix docker 无法启动
 提示如下
 ```
 # zabbix logs zabbix
