@@ -6,11 +6,12 @@ zabbix server 容器(meetbill/zabbix)提供以下服务
 > * MySQL instance supporting Zabbix, 用户为 `zabbix` 密码为`zabbix`
 > * Monit deamon managing the processes (http://$container_ip:2812, user 'myuser' and password 'mypassword').
 
-# 安装docker
+# 使用
+## 安装docker
 
-安装docker可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html)中docker安装部分
+Centos7.3 安装 docker 可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html)中 docker 安装部分
 
-# 运行容器
+## 运行容器
 ```
 #docker run -d  \
 --restart always \
@@ -46,12 +47,19 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 'php-fpm' process is not running
 'php-fpm' process is running with pid 670
 ```
+## 访问
 
-# 连接容器
+浏览器中输入`http://服务IP地址`即可以看到 zabbix 登陆界面
+
+> * 登陆名 `admin`
+> * 登陆密码 `zabbix`
+
+# 运维
+## 连接容器
 ```
 # docker exec -i -t zabbix /bin/bash
 ```
-# 牛刀小试
+## 牛刀小试
 **使用zabbix_server docker容器监控物理机(本机)**
 ```
 (1)物理机器安装 zabbix_agent 时,配置 zabbix_server 的 IP 为 zabbix_server 的容器IP(docker inspect -f '{{.NetworkSettings.IPAddress}}' zabbix)
