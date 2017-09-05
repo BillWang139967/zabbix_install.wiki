@@ -96,7 +96,12 @@ Monit daemon with PID 1 awakened
 Running Monit...
 Monit daemon with PID 1 awakened
 ```
+网上解决方法
+```
+just delete the /var/run/monit.pid of the container and then commit the change to the image.
+```
 目前解决方法
 ```
-重启一个 zabbix docker
+#docker stop zabbix
+#然后上面方法启动个 zabbix1
 ```
