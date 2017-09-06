@@ -103,6 +103,12 @@ HttpRequest: access denied -- client [10.20.133.44]: missing or invalid Authoriz
 ```
 ## 3.6 清除数据重新启动
 
+```
+#docker stop zabbix
+#rm -rf /var/lib/zabbix
+#docker start zabbix
+```
+
 # 4 未解决问题
 
 ## 4.1 服务器异常关闭重启后 zaabbix docker 无法启动
