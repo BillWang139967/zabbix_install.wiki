@@ -87,6 +87,9 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 # 4 未解决问题
 
 ## 4.1 服务器异常关闭重启后 zaabbix docker 无法启动
+
+遇到的问题是Docker容器启动后自动退出，如果容器启动参数时包含“--restart=always” 或“--restart”则会不停重启
+
 提示如下
 ```
 # docker logs zabbix
@@ -96,9 +99,9 @@ Monit daemon with PID 1 awakened
 Running Monit...
 Monit daemon with PID 1 awakened
 ```
-网上解决方法
+原因
 ```
-just delete the /var/run/monit.pid of the container and then commit the change to the image.
+容器的PID1进程(初始化进程)运行时异常退出。docker 检测有异常则重启容器，然后容器检测到已经有 monit 进程，则返回 "Monit daemon with PID 1 awakened" 提醒。
 ```
 目前解决方法
 ```
