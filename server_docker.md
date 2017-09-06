@@ -113,6 +113,8 @@ HttpRequest: access denied -- client [10.20.133.44]: missing or invalid Authoriz
 
 ## 4.1 服务器异常关闭重启后 zaabbix docker 无法启动
 
+此问题偶尔出现，假如遇到的话，可以查看下面内容
+
 遇到的问题是Docker容器启动后自动退出，如果容器启动参数时包含“--restart=always” 或“--restart”则会不停重启
 
 提示如下
