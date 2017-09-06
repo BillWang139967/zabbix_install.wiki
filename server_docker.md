@@ -12,7 +12,7 @@
     * [3.4 日志说明](#34-日志说明)
     * [3.5 清理容器](#35-清理容器)
     * [3.6 清除数据重新启动](#36-清除数据重新启动)
-* [4 未解决问题](#4-未解决问题)
+* [4 FAQ](#4-FAQ)
     * [4.1 服务器异常关闭重启后 zaabbix docker 无法启动](#41-服务器异常关闭重启后-zaabbix-docker-无法启动)
 
 
@@ -109,7 +109,7 @@ HttpRequest: access denied -- client [10.20.133.44]: missing or invalid Authoriz
 #docker start zabbix
 ```
 
-# 4 未解决问题
+# 4 FAQ
 
 ## 4.1 服务器异常关闭重启后 zaabbix docker 无法启动
 
@@ -128,8 +128,9 @@ Monit daemon with PID 1 awakened
 ```
 容器的PID1进程(初始化进程)运行时异常退出。docker 检测有异常则重启容器，然后容器检测到已经有 monit 进程，则返回 "Monit daemon with PID 1 awakened" 提醒。
 ```
-目前解决方法
+解决方法
 ```
 #docker stop zabbix
 #然后上面方法启动个 zabbix1
 ```
+目前假如异常退出检测到 monit 程序已存在时，则会进入一个循环，此时可以正常访问容器，以进行调试使用
