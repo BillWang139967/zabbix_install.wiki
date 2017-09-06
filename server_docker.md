@@ -11,6 +11,7 @@
     * [3.3 牛刀小试](#33-牛刀小试)
     * [3.4 日志说明](#34-日志说明)
     * [3.5 清理容器](#35-清理容器)
+    * [3.6 清除数据重新启动](#36-清除数据重新启动)
 * [4 未解决问题](#4-未解决问题)
     * [4.1 服务器异常关闭重启后 zaabbix docker 无法启动](#41-服务器异常关闭重启后-zaabbix-docker-无法启动)
 
@@ -100,6 +101,7 @@ HttpRequest: access denied -- client [10.20.133.44]: missing or invalid Authoriz
 #docker rm zabbix
 #docker rmi meetbill/zabbix
 ```
+## 3.6 清除数据重新启动
 
 # 4 未解决问题
 
