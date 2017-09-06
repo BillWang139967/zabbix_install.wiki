@@ -84,6 +84,12 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 (1)物理机器安装 zabbix_agent 时,配置 zabbix_server 的 IP 为 zabbix_server 的容器IP(docker inspect -f '{{.NetworkSettings.IPAddress}}' zabbix)
 (2)zabbix server 配置物理机器的IP为(172.17.0.1)
 ```
+## 3.4 日志说明
+
+HttpRequest: access denied -- client [10.20.133.44]: missing or invalid Authorization header
+
+上面日志说明有用户访问 monit
+
 # 4 未解决问题
 
 ## 4.1 服务器异常关闭重启后 zaabbix docker 无法启动
