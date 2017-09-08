@@ -113,7 +113,7 @@ HttpRequest: access denied -- client [10.20.133.44]: missing or invalid Authoriz
 
 ## 4.1 服务器异常关闭重启后 zaabbix docker 无法启动
 
-此问题偶尔出现，假如遇到的话，可以查看下面内容
+【此问题已解决】
 
 遇到的问题是Docker容器启动后自动退出，如果容器启动参数时包含“--restart=always” 或“--restart”则会不停重启
 
@@ -128,11 +128,5 @@ Monit daemon with PID 1 awakened
 ```
 原因
 ```
-容器的PID1进程(初始化进程)运行时异常退出。docker 检测有异常则重启容器，然后容器检测到已经有 monit 进程，则返回 "Monit daemon with PID 1 awakened" 提醒。
+容器的PID1进程(初始化进程)运行时异常退出。docker 检测有异常则重启容器，然后容器检测到已经有 monit 进程(查看有/var/run/monit.pid文件)，则返回 "Monit daemon with PID 1 awakened" 然后退出。
 ```
-解决方法
-```
-#docker stop zabbix
-#然后上面方法启动个 zabbix1
-```
-目前假如异常退出检测到 monit 程序已存在时，则会进入一个循环，此时可以正常访问容器，以进行调试使用
