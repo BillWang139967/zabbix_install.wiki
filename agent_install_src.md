@@ -1,5 +1,5 @@
 ## agent 源码编译安装
-
+## 安装
 ### 添加用户群组
 ```
 #groupadd zabbix
@@ -33,4 +33,9 @@ PrivateTmp=yes
 
 [Install]
 WantedBy=multi-user.target
+```
+## 管理服务
+```
+systemctl start zabbix-agentd
+systemctl enable zabbix-agentd
 ```
