@@ -14,7 +14,7 @@
 ```
 ### 其他
 
-* 将执行文件放到 /usr/sbin/zabbix-agentd
+* 将执行文件[原位置:/usr/local/zabbix/sbin/zabbix_agentd]放到 /usr/sbin/zabbix-agentd
 * 将配置文件放到 /etc/zabbix
 * 将启动文件放到 /usr/lib/systemd/system/(suse 12 & Centos 7)
 
