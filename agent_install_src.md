@@ -1,4 +1,9 @@
 ## agent 源码编译安装
+## 下载
+源码包所有下载包如下(PC打不开可以使用 手机/pad 打开哈)，平常下载包我就是使用pad进行下载
+```
+https://sourceforge.net/projects/zabbix/files/ZABBIX%20Latest%20Stable/
+```
 ## 安装
 ### 添加用户群组
 ```
