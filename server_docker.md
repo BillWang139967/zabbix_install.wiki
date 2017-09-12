@@ -13,7 +13,7 @@
     * [3.5 清除数据重新启动](#36-清除数据重新启动)
 * [4 FAQ](#4-FAQ)
     * [4.1 服务器异常关闭重启后 zaabbix docker 无法启动](#41-服务器异常关闭重启后-zaabbix-docker-无法启动)
-    * [4.2 牛刀小试](#33-牛刀小试)
+    * [4.2 zabbix_server 容器监控本机物理机](#42-zabbix_server-容器监控本机物理机)
 
 
 <!-- vim-markdown-toc -->
