@@ -8,12 +8,12 @@
 * [3 运维](#3-运维)
     * [3.1 连接容器](#31-连接容器)
     * [3.2 查看服务运行状态](#32-查看服务运行状态)
-    * [3.3 牛刀小试](#33-牛刀小试)
-    * [3.4 日志说明](#34-日志说明)
-    * [3.5 清理容器](#35-清理容器)
-    * [3.6 清除数据重新启动](#36-清除数据重新启动)
+    * [3.3 日志说明](#34-日志说明)
+    * [3.4 清理容器](#35-清理容器)
+    * [3.5 清除数据重新启动](#36-清除数据重新启动)
 * [4 FAQ](#4-FAQ)
     * [4.1 服务器异常关闭重启后 zaabbix docker 无法启动](#41-服务器异常关闭重启后-zaabbix-docker-无法启动)
+    * [4.2 牛刀小试](#33-牛刀小试)
 
 
 <!-- vim-markdown-toc -->
@@ -82,26 +82,21 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 访问 `http://ip:2812` (其中的 IP 更换为服务器IP)
 > * 登陆名:`myuser`
 > * 密码:`mypassword`
-## 3.3 牛刀小试
-**使用zabbix_server docker容器监控物理机(本机)**
-```
-(1)物理机器安装 zabbix_agent 时,配置 zabbix_server 的 IP 为 zabbix_server 的容器IP(docker inspect -f '{{.NetworkSettings.IPAddress}}' zabbix)
-(2)zabbix server 配置物理机器的IP为(172.17.0.1)
-```
-## 3.4 日志说明
+
+## 3.3 日志说明
 
 HttpRequest: access denied -- client [10.20.133.44]: missing or invalid Authorization header
 
 上面日志说明有用户访问 monit
 
-## 3.5 清理容器
+## 3.4 清理容器
 
 ```
 #docker stop zabbix
 #docker rm zabbix
 #docker rmi meetbill/zabbix
 ```
-## 3.6 清除数据重新启动
+## 3.5 清除数据重新启动
 
 ```
 #docker stop zabbix
@@ -130,3 +125,29 @@ Monit daemon with PID 1 awakened
 ```
 容器的PID1进程(初始化进程)运行时异常退出。docker 检测有异常则重启容器，然后容器检测到已经有 monit 进程(查看有/var/run/monit.pid文件)，则返回 "Monit daemon with PID 1 awakened" 然后退出。
 ```
+## 4.2 zabbix_server 容器监控本机物理机
+* 背景
+    ```
+    zabbix_server 使用容器安装，agent 装在物理机上，zabbix_server 监控本机的物理机器时
+    ```
+* 问题
+
+    zabbix_server 容器监控其他物理机器使用物理机器的真实 IP 即可，监控容器本身所在的物理机器时会有问题，提示如下
+    ```
+    # zabbix server 容器中获取容器所在物理机上的 agent 的信息
+    [root@328ac2a86196 zabbix]# zabbix_get -s 192.168.1.2 -k agent.ping
+    zabbix_get [1527]: Check access restrictions in Zabbix agent configuration
+
+    # zabbix agent 日志
+    [时间] failed to accept an incoming connection: connection from "172.17.0.8" rejected, allowed hosts: "192.168.1.2"
+    ```
+* 分析
+    ```
+    zabbix server 访问本机物理机器的 zabbix agent 时使用的容器中的 IP ，与 zabbix agent 配置的地址(本机物理机实际地址不符) 
+    ```
+* 解决方法
+    ```
+    (1)物理机器安装 zabbix_agent 时
+    配置 zabbix_server 的 IP 为 zabbix_server 的容器IP
+    获取zabbix server 容器IP 的方式(docker inspect -f '{{.NetworkSettings.IPAddress}}' zabbix)
+    ```
