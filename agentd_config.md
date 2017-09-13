@@ -1,5 +1,19 @@
 ## agent 常用配置
- 
+### 安装完 agent 后自动更新的配置有
+
+```
+LogFile=/var/log/zabbix/zabbix_agentd.log
+EnableRemoteCommands=1
+Server=xxx.xxx.xxx.xxx
+ServerActive=xxx.xxx.xxx.xxx
+Hostname=ceshi_115
+HostMetadata=hostgroup1
+Timeout=10
+AllowRoot=1
+UnsafeUserParameters=1
+Include=/etc/zabbix/zabbix_agentd.d/
+``` 
+### 配置详解
 AllowRoot
 ```
 默认值：0
