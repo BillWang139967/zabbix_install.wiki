@@ -14,6 +14,7 @@
 * [4 FAQ](#4-FAQ)
     * [4.1 服务器异常关闭重启后 zaabbix docker 无法启动](#41-服务器异常关闭重启后-zaabbix-docker-无法启动)
     * [4.2 zabbix_server 容器监控本机物理机](#42-zabbix_server-容器监控本机物理机)
+    * [4.3 容器启动时挂载卷只读导致 mysql 无法启动成功](#43-容器启动时挂载卷只读导致-mysql-无法启动成功)
 
 
 <!-- vim-markdown-toc -->
@@ -151,3 +152,18 @@ Monit daemon with PID 1 awakened
     配置 zabbix_server 的 IP 为 zabbix_server 的容器IP
     获取zabbix server 容器IP 的方式(docker inspect -f '{{.NetworkSettings.IPAddress}}' zabbix)
     ```
+## 4.3 容器启动时挂载卷只读导致 mysql 无法启动成功
+
+在逻辑卷后添加`:rw`显式的表面挂载卷可读写
+```
+#docker stop zabbix
+#docker rm zabbix
+#docker run -d  \
+--restart always \
+-p 10051:10051 \
+-p 80:80 \
+-p 2812:2812 \
+-v /var/lib/zabbix/:/var/lib/mysql:rw \
+-v /etc/zabbix/alert:/etc/zabbix/alert:rw \
+--name zabbix meetbill/zabbix
+```
