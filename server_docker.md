@@ -154,6 +154,8 @@ Monit daemon with PID 1 awakened
     ```
 ## 4.3 容器启动时挂载卷只读导致 mysql 无法启动成功
 
+`Centos  7.3 上遇到此问题时，查看下 selinux 是否已关闭，可以关闭状态下，重新启动容器`
+
 在逻辑卷后添加`:rw`显式的表面挂载卷可读写
 ```
 #docker stop zabbix
