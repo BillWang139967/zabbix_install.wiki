@@ -9,6 +9,7 @@
 > * [zabbix agent Centos 6.5](https://github.com/BillWang139967/zabbix_install/wiki/agent_centos)
 > * [zabbix agent suse 12](https://github.com/BillWang139967/zabbix_install/wiki/agent_suse)
 > * [zabbix agent 源码编译安装](https://github.com/BillWang139967/zabbix_install/wiki/agent_install_src)
+> * [zabbix agent 常用技巧](https://github.com/BillWang139967/zabbix_install/wiki/agent_skill)
 
 ## 其他
 > * [安装包说明](https://github.com/BillWang139967/zabbix_install/wiki/packages)
