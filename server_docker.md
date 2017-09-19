@@ -152,6 +152,8 @@ Monit daemon with PID 1 awakened
     配置 zabbix_server 的 IP 为 zabbix_server 的容器IP
     获取zabbix server 容器IP 的方式(docker inspect -f '{{.NetworkSettings.IPAddress}}' zabbix)
     ```
+`注意:`使用命令获取到的容器 IP 地址写入到文件中后面会有`^M`，可以通过`echo ${IP} | sed  's/\r//g'`方式去掉
+
 ## 4.3 容器启动时挂载卷只读导致 mysql 无法启动成功
 
 `Centos  7.3 上遇到此问题时，查看下 selinux 是否已关闭，可以关闭状态下，重新启动容器`
