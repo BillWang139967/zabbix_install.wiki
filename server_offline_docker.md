@@ -2,11 +2,11 @@
 ## (1)系统准备
 > * centos7.3
 
-## (2)离线安装docker
+## (2)离线安装 docker
 
-安装docker可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html)中docker安装部分
+安装docker可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html)中 docker 安装部分
 
-## (3)下载并导入zabbix镜像
+## (3)下载并导入 zabbix 镜像
 
 `注意:百度云上镜像可能不是最新的镜像，最好是在有网环境下直接导出新的镜像进行离线使用`
 
@@ -28,7 +28,7 @@
 -v /etc/zabbix/alert:/etc/zabbix/alert \
 --name zabbix meetbill/zabbix
 ```
-执行上述命令后，会使用`meetbill/zabbix`镜像，并指定启动后的容器名字为`zabbix`，启动容器后，会花费一点儿时间初始化数据库，可以通过下面命令查看初始化数据库进度
+执行上述命令后，会使用 `meetbill/zabbix` 镜像，并指定启动后的容器名字为 `zabbix`，启动容器后，会花费一点儿时间初始化数据库，可以通过下面命令查看初始化数据库进度
 
 同时运行容器时加 
 > * `-v /var/lib/zabbix:/var/lib/mysql` 将mysql数据存储在本地目录 /var/lib/zabbix 中
