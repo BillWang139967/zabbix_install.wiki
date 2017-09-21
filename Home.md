@@ -15,6 +15,7 @@
 > * [安装包说明](https://github.com/BillWang139967/zabbix_install/wiki/packages)
 > * [容器中检查服务状态](https://github.com/BillWang139967/zabbix_install/wiki/check_service)
 > * [zabbix agent 常用配置](https://github.com/BillWang139967/zabbix_install/wiki/agentd_config)
+> * [Linux agent key](https://github.com/BillWang139967/zabbix_install/wiki/agent_key)
 > * [收藏内容](https://github.com/BillWang139967/zabbix_install/wiki/mark)
 
 ## 更新内容
