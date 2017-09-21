@@ -14,7 +14,8 @@
 
 导入镜像
 ```
-#docker load -i zabbix3.0.6.tar
+#tar -zxvf zabbix_docker_offline3.0.6.tar.gz
+#docker load -i zabbix_docker_offline3.0.6/zabbix3.0.6.tar
 ```
 ## (4)运行容器
 ```
