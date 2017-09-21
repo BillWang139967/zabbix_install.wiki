@@ -2,7 +2,7 @@ Linux系统：
 
 | 类别 | key | 说明 | 
 | :-: | :- | :- | 
-|内存|vm.memory.size[available]|系统中已用内存量| 
+|内存|vm.memory.size[available]|系统中可用内存量| 
 |内存|vm.memory.size[total]|系统总共内存量|
 |swap 空间|system.swap.size[,free]|剩余 swap|  	
 |swap 空间|system.swap.size[,pfree]|剩余 swap率|	
