@@ -1,6 +1,6 @@
 ## 一键进行部署及配置
 
-### 部署包结构说明
+## 1 部署包结构说明
 ```
 onekey_deploy
 ├── config
@@ -34,9 +34,9 @@ onekey_deploy
 │       └── sshpass
 └── start.sh--------------------【总启动程序】
 ```
-## 功能
-### 单独部署 agent 
+## 2 功能
+### 2.1 单独部署 agent 
 deploy_monitor_agent 可单独部署管理
 
-### 单独部署/配置 server
+### 2.2 单独部署/配置 server
 deploy_monitor_server
