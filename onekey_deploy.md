@@ -1,0 +1,36 @@
+## 一键进行部署及配置
+
+### 部署包结构说明
+```
+onekey_deploy
+├── config
+│   ├── deploy-config.monitor---【zabbix server 地址等配置】
+│   └── deploy-config.agent-----【zabbix agent 机器地址/用户名/用户密码】
+├── deploy_monitor_agent
+│   ├── agent
+│   │   ├── scripts
+│   │   │   └── update_hosts.sh
+│   │   └── zabbix_agent_1.0.2.tar.gz
+│   ├── config
+│   │   ├── sshkey
+│   │   │   ├── id_rsa
+│   │   │   └── id_rsa.pub
+│   │   └── deploy-config.agent
+│   ├── do-agent-monitor.sh
+│   ├── main.sh-----------------【可单独执行，进行安装/重启 agent ，同时可以更新agent中zabbix server地址】
+│   ├── README.md
+│   └── tools
+│       └── sshpass
+├── deploy_monitor_server
+│   ├── config
+│   │   ├── deploy-config.monitor
+│   │   └── sshkey
+│   │       ├── id_rsa
+│   │       └── id_rsa.pub
+│   ├── main.sh-----------------【可单独执行，进行安装/配置 server】
+│   ├── package
+│   │   └── monitor_server1.0.8.tar.gz
+│   └── tools
+│       └── sshpass
+└── start.sh--------------------【总启动程序】
+```
