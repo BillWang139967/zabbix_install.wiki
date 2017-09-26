@@ -34,3 +34,9 @@ onekey_deploy
 │       └── sshpass
 └── start.sh--------------------【总启动程序】
 ```
+## 功能
+### 单独部署 agent 
+deploy_monitor_agent 可单独部署管理
+
+### 单独部署/配置 server
+deploy_monitor_server
