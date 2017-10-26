@@ -1,4 +1,3 @@
-
 <!-- vim-markdown-toc GFM -->
 * [1 简介](#1-简介)
 * [2 使用](#2-使用)
@@ -11,11 +10,11 @@
     * [3.3 日志说明](#33-日志说明)
     * [3.4 清理容器](#34-清理容器)
     * [3.5 清除数据重新启动](#35-清除数据重新启动)
-* [4 FAQ](#4-FAQ)
-    * [4.1 服务器异常关闭重启后 zaabbix docker 无法启动](#41-服务器异常关闭重启后-zaabbix-docker-无法启动)
+    * [3.6 zabbix 容器无法正常启动时如何进入 debug 模式](#36-zabbix-容器无法正常启动时如何进入-debug-模式)
+* [4 FAQ](#4-faq)
+    * [4.1 服务器异常关闭重启后 zabbix docker 无法启动](#41-服务器异常关闭重启后-zabbix-docker-无法启动)
     * [4.2 zabbix_server 容器监控本机物理机](#42-zabbix_server-容器监控本机物理机)
     * [4.3 容器启动时挂载卷只读导致 mysql 无法启动成功](#43-容器启动时挂载卷只读导致-mysql-无法启动成功)
-
 
 <!-- vim-markdown-toc -->
 # 1 简介
@@ -104,10 +103,19 @@ HttpRequest: access denied -- client [10.20.133.44]: missing or invalid Authoriz
 #rm -rf /var/lib/zabbix
 #docker start zabbix
 ```
+## 3.6 zabbix 容器无法正常启动时如何进入 debug 模式
+
+```
+在 mysql 数据卷本地磁盘目录创建 .meetbill-debug 文件
+
+如 mysql 数据存放在 /var/lib/zabbix 则
+$cd /var/lib/zabbix
+$touch .meetbill-debug
+```
 
 # 4 FAQ
 
-## 4.1 服务器异常关闭重启后 zaabbix docker 无法启动
+## 4.1 服务器异常关闭重启后 zabbix docker 无法启动
 
 【此问题已解决】
 
