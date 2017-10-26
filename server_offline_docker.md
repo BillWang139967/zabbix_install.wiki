@@ -1,14 +1,24 @@
 # 简介
-## (1)系统准备
+<!-- vim-markdown-toc GFM -->
+* [1 系统准备](#1-系统准备)
+* [2 离线安装 docker](#2-离线安装-docker)
+    * [2.1 下载并导入 zabbix 镜像](#21-下载并导入-zabbix-镜像)
+    * [2.2 运行容器](#22-运行容器)
+    * [2.3 访问 zabbix](#23-访问-zabbix)
+* [3 导出 zabbix 镜像](#3-导出-zabbix-镜像)
+
+<!-- vim-markdown-toc -->
+
+## 1 系统准备
 > * centos7.3
 
-## (2)离线安装 docker
+## 2 离线安装 docker
 
-安装docker可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html)中 docker 安装部分
+安装 docker 可以查看 [手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html) 中 docker 安装部分
 
-## (3)下载并导入 zabbix 镜像
+### 2.1 下载并导入 zabbix 镜像
 
-`注意:百度云上镜像可能不是最新的镜像，最好是在有网环境下直接导出新的镜像进行离线使用`
+`注意：百度云上镜像可能不是最新的镜像，最好是在有网环境下直接导出新的镜像进行离线使用`
 
 [百度云下载](http://pan.baidu.com/s/1eRLTLbO) 密码：b0w5
 
@@ -17,7 +27,7 @@
 #tar -zxvf zabbix_docker_offline3.0.6.tar.gz
 #docker load -i zabbix_docker_offline3.0.6/zabbix3.0.6.tar
 ```
-## (4)运行容器
+### 2.2 运行容器
 ```
 #docker run -d  \
 --restart always \
@@ -30,14 +40,14 @@
 ```
 执行上述命令后，会使用 `meetbill/zabbix` 镜像，并指定启动后的容器名字为 `zabbix`，启动容器后，会花费一点儿时间初始化数据库，可以通过下面命令查看初始化数据库进度
 
-同时运行容器时加 
-> * `-v /var/lib/zabbix:/var/lib/mysql` 将mysql数据存储在本地目录 /var/lib/zabbix 中
+同时运行容器时加
+> * `-v /var/lib/zabbix:/var/lib/mysql` 将 mysql 数据存储在本地目录 /var/lib/zabbix 中
 > * `-v /etc/zabbix/alert:/etc/zabbix/alert` 可以在此目录配置邮件监控发送邮箱配置
 
 ```
 #docker logs -f zabbix
---------------------------------------------------------------出现以下内容初始化OK
-Running Monit... 
+-------------------------------------------------------------- 出现以下内容初始化 OK
+Running Monit...
 'mysqld' process is not running
  New Monit id: 82f51c8f1808824fa723284546da261e
  Stored in '/root/.monit.id'
@@ -53,6 +63,12 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 'php-fpm' process is not running
 'php-fpm' process is running with pid 670
 ```
-### (5)访问zabbix
+### 2.3 访问 zabbix
 
-访问`http://IP:10080`进行访问zabbix
+访问`http://IP:10080`进行访问 zabbix
+
+## 3 导出 zabbix 镜像
+
+```
+docker save -o zabbix3.0.6_20171026.tar meetbill/zabbix
+```
