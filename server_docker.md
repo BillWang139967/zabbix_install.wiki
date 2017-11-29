@@ -28,7 +28,7 @@ zabbix server 容器(meetbill/zabbix)提供以下服务
 # 2 使用
 ## 2.1 安装docker
 
-Centos7.3 安装 docker 可以查看[手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html)中 docker 安装部分
+Centos7.3 安装 docker 可以查看[手册](https://github.com/BillWang139967/op_practice_book/blob/master/doc/cloud/docker.md)中 docker 安装部分
 
 ## 2.2 运行容器
 ```
