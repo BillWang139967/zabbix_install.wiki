@@ -14,7 +14,7 @@
 
 ## 2 离线安装 docker
 
-安装 docker 可以查看 [手册](https://billwang139967.gitbooks.io/op_practice_book/content/doc/cloud/docker.html) 中 docker 安装部分
+安装 docker 可以查看 [手册](https://github.com/BillWang139967/op_practice_book/blob/master/doc/cloud/docker.md) 中 docker 安装部分
 
 ### 2.1 下载并导入 zabbix 镜像
 
