@@ -148,6 +148,7 @@ Monit daemon with PID 1 awakened
     zabbix_get [1527]: Check access restrictions in Zabbix agent configuration
 
     # zabbix agent 日志
+    server 访问 agent 时问题
     [时间] failed to accept an incoming connection: connection from "172.17.0.8" rejected, allowed hosts: "192.168.1.2"
     ```
 * 分析
