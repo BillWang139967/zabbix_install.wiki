@@ -21,7 +21,7 @@
 zabbix server 容器(meetbill/zabbix)提供以下服务
 
 > * zabbix 服务端(端口为10051)
-> * Zabbix Web 端口为80 (e.g. http://$container_ip )
+> * Zabbix Web 端口为10080 (e.g. http://$container_ip )
 > * MySQL instance supporting Zabbix, 用户为 `zabbix` 密码为`zabbix`
 > * Monit deamon managing the processes (http://$container_ip:2812, user 'myuser' and password 'mypassword').
 
@@ -35,7 +35,7 @@ Centos7.3 安装 docker 可以查看[手册](https://github.com/BillWang139967/o
 #docker run -d  \
 --restart always \
 -p 10051:10051 \
--p 80:80 \
+-p 10080:80 \
 -p 2812:2812 \
 -v /var/lib/zabbix/:/var/lib/mysql \
 -v /etc/zabbix/alert:/etc/zabbix/alert \
@@ -68,9 +68,9 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 ```
 ## 2.3 访问
 
-浏览器中输入`http://服务IP地址`即可以看到 zabbix 登陆界面
+浏览器中输入`http://服务IP地址:10080`即可以看到 zabbix 登陆界面
 
-> * 登陆名 `admin`
+> * 登陆名 `Admin`
 > * 登陆密码 `zabbix`
 
 # 3 运维
