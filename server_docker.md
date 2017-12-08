@@ -174,7 +174,7 @@ Monit daemon with PID 1 awakened
 #docker run -d  \
 --restart always \
 -p 10051:10051 \
--p 80:80 \
+-p 10080:80 \
 -p 2812:2812 \
 -v /var/lib/zabbix/:/var/lib/mysql:rw \
 -v /etc/zabbix/alert:/etc/zabbix/alert:rw \
