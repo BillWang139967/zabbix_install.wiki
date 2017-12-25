@@ -2,7 +2,7 @@
 
 > * [zabbix server 物理机安装(Centos6.5)](https://github.com/BillWang139967/zabbix_install/wiki/server_install)
 > * [zabbix server docker(有网环境)](https://github.com/BillWang139967/zabbix_install/wiki/server_docker)
-> * [zabbix server docker(离线环境)](https://github.com/BillWang139967/zabbix_install/wiki/server_offline_docker)
+> * [zabbix server docker(离线环境)](https://github.com/BillWang139967/zabbix_install/wiki/server_offline_docker)----推荐
 
 ## zabbix agent
 
