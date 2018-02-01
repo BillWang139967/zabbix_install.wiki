@@ -30,7 +30,7 @@
 >   * [安装包说明](https://github.com/BillWang139967/zabbix_install/wiki/packages)
 >   * [容器中检查服务状态](https://github.com/BillWang139967/zabbix_install/wiki/check_service)
 > * server
->   * zabbix server的进程说明
+>   * [zabbix server的进程说明](https://github.com/BillWang139967/zabbix_install/wiki/zabbix_server)
 > * agent
 >   * [zabbix agent 常用配置](https://github.com/BillWang139967/zabbix_install/wiki/agentd_config)
 >   * [Linux agent key](https://github.com/BillWang139967/zabbix_install/wiki/agent_key)
