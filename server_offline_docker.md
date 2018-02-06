@@ -5,7 +5,8 @@
     * [2.1 下载并导入 zabbix 镜像](#21-下载并导入-zabbix-镜像)
     * [2.2 运行容器](#22-运行容器)
     * [2.3 访问 zabbix](#23-访问-zabbix)
-* [3 导出 zabbix 镜像](#3-导出-zabbix-镜像)
+* [3 以 host 方式启动容器](#3-以-host-方式启动容器)
+* [4 导出 zabbix 镜像](#4-导出-zabbix-镜像)
 
 <!-- vim-markdown-toc -->
 
@@ -66,7 +67,17 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 
 访问`http://IP:10080`进行访问 zabbix
 
-## 3 导出 zabbix 镜像
+## 3 以 host 方式启动容器 
+
+容器和主机共用网络资源，使用宿主机的IP和端口
+
+```
+#docker run -d --network=host --restart always  -v /var/lib/zabbix/:/var/lib/mysql -v /etc/zabbix/alert:/etc/zabbix/alert --name zabbix meetbill/zabbix
+```
+
+对于 zabbix 来说是个比较好的选择，因为 zabbix 容器使用这种方式时，物理机器的 zabbix agent 无需连接 zabbix 的容器 IP
+
+## 4 导出 zabbix 镜像
 
 ```
 docker save -o zabbix3.0.6_20171026.tar meetbill/zabbix
