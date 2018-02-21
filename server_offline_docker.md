@@ -94,11 +94,10 @@ Starting Monit 5.22.0 daemon with http interface at [*]:2812
 > * (1) 容器 IP 启动后可能会发生变化
 > * (2) Server 所在容器的物理机在 Zabbix server 中的 IP 是 Docker 虚拟网段的 IP，而不是物理网卡 IP，假如对接第三方监控时，需要对此机器进行特殊处理
 
-所以建议使用 Host 网络模式启动容器
+所以建议使用 Host 网络模式启动 Zabbix server 容器
 
 ## 4 导出 Zabbix 镜像
 
 ```
 docker save -o zabbix3.0.6_20171026.tar meetbill/zabbix
 ```
-
